@@ -1,0 +1,8 @@
+id,establishment_name,establishment_id,ein,company_name,street_address,city,state,zip_code,naics_code,naics_year,industry_description,establishment_type,size,annual_average_employees,total_hours_worked,no_injuries_illnesses,total_deaths,total_dafw_cases,total_djtr_cases,total_other_cases,total_dafw_days,total_djtr_days,total_injuries,total_skin_disorders,total_respiratory_conditions,total_poisonings,total_hearing_loss,total_other_illnesses,created_timestamp,change_reason,year_filing_for
+1001,EXAMPLE SITE 1,501,900000001,EXAMPLE COMPANY,1 EXAMPLE ROAD,SAMPLETOWN,TX,7.5001E+08,236220,2022,Example industry,1,21,40,80000,1,0,1,1,1,10,5,3,0,0,0,0,0,1/2/2025 10:30,,2024
+1002,EXAMPLE SITE 2,502,900000002,EXAMPLE COMPANY,2 EXAMPLE ROAD,SAMPLETOWN,TX,75002,236220,2022,Example industry,1,21,40,80000,1,0,1,1,1,10,5,5,0,0,0,0,0,1/2/2025 10:30,,2024
+1003,EXAMPLE SITE 3,503,900000003,EXAMPLE COMPANY,3 EXAMPLE ROAD,SAMPLETOWN,TX,75003,236220,2022,Example industry,1,1,60,120000,1,0,1,1,1,10,5,3,0,0,0,0,0,1/2/2025 10:30,,2024
+1004,EXAMPLE SITE 4,504,900000004,EXAMPLE COMPANY,4 EXAMPLE ROAD,SAMPLETOWN,TX,75004,452311,2022,Example industry,,22,150,300000,1,0,1,1,1,10,5,3,0,0,0,0,0,1/2/2025 10:30,,2024
+1005,EXAMPLE SITE 5,505,900000005,EXAMPLE COMPANY,5 EXAMPLE ROAD,SAMPLETOWN,TX,75005,238160,,Example industry,1,21,40,80000,1,0,1,0,1,10,7,2,0,0,0,0,0,1/2/2025 10:30,,2024
+1006,EXAMPLE SITE 6,506,900000006,EXAMPLE COMPANY,6 EXAMPLE ROAD,SAMPLETOWN,NH,75006-1234,236220,2022,Example industry,1,21,40,80000,1,1,1,1,1,10,5,4,0,0,0,0,0,1/2/2025 10:30,,2024
+1004,EXAMPLE SITE 4,504,900000004,EXAMPLE COMPANY,4 EXAMPLE ROAD,SAMPLETOWN,TX,75004,452311,2022,Example industry,1,22,150,300000,1,0,1,1,1,10,5,3,0,0,0,0,0,1/2/2025 10:30,,2024
