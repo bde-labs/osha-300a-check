@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+# Run the offline tests. Writes no file (python3 -B), needs no network.
+set -euo pipefail
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest -q tests.test_osha_300a_check
+set +e
+python3 -B -m osha_300a_check >/dev/null 2>&1
+code=$?
+set -e
+if [ "$code" -ne 2 ]; then
+  echo "check: running with no arguments should exit 2, got $code" >&2
+  exit 1
+fi
+python3 -B -m osha_300a_check samples/clean.csv >/dev/null
+set +e
+python3 -B -m osha_300a_check samples/broken.csv >/dev/null 2>&1
+code=$?
+set -e
+if [ "$code" -ne 1 ]; then
+  echo "check: samples/broken.csv should exit 1, got $code" >&2
+  exit 1
+fi
+echo "check: OK"
